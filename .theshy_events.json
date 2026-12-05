@@ -1,5 +1,35 @@
 [
   {
+    "type": "lp_changed",
+    "account": "은여하#1103",
+    "slug": "smurf",
+    "game_type": "SOLORANKED",
+    "old_lp": 75,
+    "new_lp": 25,
+    "delta": -50,
+    "tier": "DIAMOND",
+    "division": 1,
+    "timestamp": "2026-12-05T10:58:47.962863+09:00"
+  },
+  {
+    "type": "opgg_updated",
+    "account": "은여하#1103",
+    "slug": "smurf",
+    "updated_at": "2026-12-05T04:26:56+09:00",
+    "level": 99,
+    "is_active": false,
+    "timestamp": "2026-12-05T10:58:47.962056+09:00"
+  },
+  {
+    "type": "opgg_updated",
+    "account": "The shy#asdf",
+    "slug": "main",
+    "updated_at": "2026-12-05T07:25:55+09:00",
+    "level": 303,
+    "is_active": false,
+    "timestamp": "2026-12-05T10:58:47.961286+09:00"
+  },
+  {
     "type": "opgg_updated",
     "account": "은여하#1103",
     "slug": "smurf",
@@ -871,32 +901,5 @@
     "level": 99,
     "is_active": false,
     "timestamp": "2026-11-16T17:33:13.093442+09:00"
-  },
-  {
-    "type": "opgg_updated",
-    "account": "The shy#asdf",
-    "slug": "main",
-    "updated_at": "2026-11-16T17:33:08+09:00",
-    "level": 303,
-    "is_active": true,
-    "timestamp": "2026-11-16T17:33:13.088895+09:00"
-  },
-  {
-    "type": "opgg_updated",
-    "account": "은여하#1103",
-    "slug": "smurf",
-    "updated_at": "2026-11-16T06:57:47+09:00",
-    "level": 99,
-    "is_active": false,
-    "timestamp": "2026-11-16T10:35:13.646299+09:00"
-  },
-  {
-    "type": "opgg_updated",
-    "account": "The shy#asdf",
-    "slug": "main",
-    "updated_at": "2026-11-16T07:36:01+09:00",
-    "level": 303,
-    "is_active": false,
-    "timestamp": "2026-11-16T10:35:13.645687+09:00"
   }
 ]
