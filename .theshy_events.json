@@ -1,5 +1,23 @@
 [
   {
+    "type": "opgg_updated",
+    "account": "은여하#1103",
+    "slug": "smurf",
+    "updated_at": "2026-12-06T09:38:51+09:00",
+    "level": 99,
+    "is_active": false,
+    "timestamp": "2026-12-06T17:09:06.478394+09:00"
+  },
+  {
+    "type": "opgg_updated",
+    "account": "The shy#asdf",
+    "slug": "main",
+    "updated_at": "2026-12-06T14:44:58+09:00",
+    "level": 303,
+    "is_active": false,
+    "timestamp": "2026-12-06T17:09:06.477617+09:00"
+  },
+  {
     "type": "rank_changed",
     "account": "은여하#1103",
     "slug": "smurf",
@@ -883,23 +901,5 @@
     "level": 303,
     "is_active": true,
     "timestamp": "2026-11-18T10:44:11.468741+09:00"
-  },
-  {
-    "type": "opgg_updated",
-    "account": "은여하#1103",
-    "slug": "smurf",
-    "updated_at": "2026-11-17T19:39:30+09:00",
-    "level": 99,
-    "is_active": false,
-    "timestamp": "2026-11-18T04:23:13.083463+09:00"
-  },
-  {
-    "type": "opgg_updated",
-    "account": "The shy#asdf",
-    "slug": "main",
-    "updated_at": "2026-11-18T00:55:46+09:00",
-    "level": 303,
-    "is_active": false,
-    "timestamp": "2026-11-18T04:23:13.082706+09:00"
   }
 ]
